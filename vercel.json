@@ -4,14 +4,6 @@
     "app": {
       "root": ".",
       "framework": "fastapi"
-    },
-    "src-tauri": {
-      "root": "desktop/src-tauri",
-      "runtime": "rust"
-    },
-    "local-image-server": {
-      "root": "docs/local-image-server",
-      "framework": "fastapi"
     }
   },
   "rewrites": [
